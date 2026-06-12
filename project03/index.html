@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DecodeLabs Project 3 - State Persistence Vault</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">DecodeLabs Vault</div>
+            <button id="menu-toggle">Menu</button>
+            <ul id="nav-links">
+                <li><a href="#">Schema Blueprint</a></li>
+                <li><a href="#">CRUD Portal</a></li>
+                <li><a href="#">Data Shield</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="grid-container">
+        <article class="main-article">
+            <h1>Architecture of State Persistence</h1>
+            <p>Direct relational interaction dashboard. Strict column assertions prevent payload anomalies.</p>
+            
+            <form id="vault-form">
+                <input type="hidden" id="edit-user-id" value="">
+                <div class="form-group">
+                    <label for="username">Full Name (NOT NULL)</label>
+                    <input type="text" id="username" placeholder="e.g. Martina Plantijn" required>
+                </div>
+                <div class="form-group" id="email-field-container">
+                    <label for="useremail">Email Address (UNIQUE)</label>
+                    <input type="email" id="useremail" placeholder="e.g. martina@decodelabs.tech">
+                </div>
+                <button type="submit" id="form-submit-btn" class="primary-btn">Insert Row Record</button>
+                <button type="button" id="cancel-edit-btn" class="secondary-btn" style="display:none; margin-top: 10px;">Cancel Edit Mode</button>
+            </form>
+            <p id="system-feedback-logs"></p>
+        </article>
+        
+        <aside class="sidebar">
+            <h2>Vault Index Matrix</h2>
+            <p>Reading directly from the stable file storage layer:</p>
+            <div id="vault-records-wrapper">
+                </div>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 DecodeLabs | Greater Lucknow, India</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
